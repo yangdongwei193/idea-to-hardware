@@ -1,7 +1,7 @@
-# 四家核实过的官网入口与公开能力
+# 乐鑫、兆易创新、嘉立创、Xometry、拓竹核实过的官网入口与公开能力
 
 > 核对时间：2026-12-27（北京时间），从各家官网公开页面读取。页面地址、产品线、工艺与材料清单都可能调整，以官网实时页面为准。
-> 本技能为第三方独立工具，与乐鑫、嘉立创、Xometry 择幂科技、拓竹均无官方关联。
+> 本技能为第三方独立工具，与乐鑫、兆易创新、嘉立创、Xometry 择幂科技、拓竹均无官方关联。
 
 ## 1. 乐鑫 Espressif（主控）
 
@@ -23,6 +23,27 @@
 - GPIO 数量：UART、I2C、SPI 每种接口需 2–4 个 GPIO；LED、按键、继电器等控制信号每个需 1 个 GPIO。
 - RAM / PSRAM：简单应用（如传感器采集）ESP32-C 系列内部 RAM 足够；涉及摄像头、LVGL 图形界面等大型应用，优先选支持 PSRAM 的芯片。
 - Flash：仅存储固件和 OTA 往往 4 MB 即可；含网页或多语言资源建议 8 MB 及以上。
+
+## 1B. 兆易创新 GigaDevice GD32（主控，工控/纯控制方向，v1.3.0）
+
+> 核对时间：2026-12-28（北京时间），以下地址均返回 HTTP 200。
+
+| 用途 | 入口 | 说明 |
+| --- | --- | --- |
+| 兆易创新官网 | https://www.gigadevice.com.cn/ | 公司官网，产品中心含 32 位微控制器（MCU） |
+| 兆易创新 MCU 产品页 | https://www.gigadevice.com.cn/product/mcu/ | 按高性能、主流型、入门级、低功耗、无线 MCU 和模组、车规级、专用 MCU 等分类列出 GD32 系列 |
+| GD32 MCU 官网首页 | https://www.gd32mcu.com/cn | GD32 MCU 专属网站 |
+| GD32 产品导航 | https://www.gd32mcu.com/cn/product | Arm Cortex-M3 / M4 / M23 / M33 / M7、RISC-V MCU 等 |
+| Cortex-M3 产品线 | https://www.gd32mcu.com/cn/product/m3 | GD32F1、GD32F2 系列 |
+| Cortex-M4 产品线 | https://www.gd32mcu.com/cn/product/m4 | GD32F3、GD32F4、GD32E103 系列 |
+| Cortex-M23 产品线 | https://www.gd32mcu.com/cn/product/m23 | GD32E23x、GD32L23x 系列 |
+| Cortex-M33 产品线 | https://www.gd32mcu.com/cn/product/m33 | GD32E5 系列、GD32W515 等 |
+| Cortex-M7 产品线 | https://www.gd32mcu.com/cn/product/m7 | GD32H7 系列 |
+| RISC-V 产品线 | https://www.gd32mcu.com/cn/product/risc | GD32VF103、GD32VW553 |
+| 资料下载 | https://www.gd32mcu.com/cn/download | 数据手册、用户手册、应用笔记（含各系列硬件开发指南）、勘误手册、固件库、烧录工具等 |
+| 官方工具 | https://www.gd32mcu.com/cn/ecosystem/officialTools | GD32 官方开发与烧录工具 |
+
+注意：`https://www.gd32mcu.com/cn/product/riscv` 返回 404，RISC-V 页面的正确地址是 `/cn/product/risc`。
 
 ## 2. 嘉立创 JLC（PCB + SMT）
 

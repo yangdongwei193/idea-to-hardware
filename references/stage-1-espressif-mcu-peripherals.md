@@ -1,8 +1,16 @@
-# 阶段 1：乐鑫主控与外设
+# 阶段 1A：乐鑫主控与外设
 
 > 资料来源：乐鑫官网芯片列表（https://www.espressif.com/zh-hans/products/socs）、ESP-Techpedia「硬件选型」（https://docs.espressif.com/projects/esp-techpedia/zh_CN/latest/esp-friends/get-started/board-selection.html）、ESP32-S3 与 ESP32-P4 产品页，2026-12-27（北京时间）读取。产品线会更新，以乐鑫官网为准。
 > 本文件不列具体引脚号。引脚功能、启动配置脚、模组尺寸等一律以对应芯片/模组的数据手册和硬件设计指南为准。
 > 本技能为第三方独立工具，与乐鑫官方无关联。
+
+## 0. 主控分流（v1.3.0）
+
+本文件是阶段 1 的乐鑫分支。进入前先判断主控方向：
+
+- 需要 Wi-Fi / BLE / Thread / Zigbee 联网、智能家居、轻度 AIoT → 继续使用本文件。
+- 工业控制、电机驱动、CAN/RS485、多路 PWM/ADC、仪器仪表、低成本纯控制，不需要无线 → 转到阶段 1B 兆易创新 GD32：`stage-1b-gigadevice-gd32-mcu.md`。
+- 既要实时控制又要联网 → 双芯组合：GD32 主控 + 乐鑫 ESP32 等无线模组，两个文件都要参考。
 
 ## 1. 常见系列速查（按官方选型表整理）
 
